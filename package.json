@@ -1,0 +1,13 @@
+{
+  "name": "pinpoint-geoguessr-field-guide",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A no-install, fair-play GeoGuessr practice location helper.",
+  "scripts": {
+    "test": "node --test tests/coordinates.test.js",
+    "serve": "python3 -m http.server 4173 --bind 0.0.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
